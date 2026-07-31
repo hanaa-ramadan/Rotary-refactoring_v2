@@ -1,0 +1,20 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Filament\Resources\Drugs\Pages;
+
+use App\Filament\Resources\Drugs\DrugResource;
+use Filament\Resources\Pages\ListRecords;
+
+class ListDrugs extends ListRecords
+{
+    protected static string $resource = DrugResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            \Filament\Actions\CreateAction::make(),
+        ];
+    }
+}
